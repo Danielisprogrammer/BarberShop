@@ -1,7 +1,18 @@
+function Nav-bar() {
+  return (
+    <nav className="navbar">
+      <ul className="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  )
+}
+
 function App() {
   return (
     <div className="app-container">
-      <h1 className="bg-red-600 m-4 text-blue-bold-800 ">BarberShop</h1>
     </div>
   )
 }
