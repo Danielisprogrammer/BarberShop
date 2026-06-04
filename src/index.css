@@ -1,0 +1,13 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100..900;1,100..900&display=swap');
+
+@theme {
+    --color-barber-primary: #d97706;
+    --color-barber-hover: #b45309;
+    --color-barber-text: #0f172f;
+    --color-barber-background: #f8fafc;
+    --color-black: #000000;
+
+    --font-family-primary: 'Montserrat', sans-serif;
+    --font-family-secondary: 'Poppins', sans-serif;
+}
